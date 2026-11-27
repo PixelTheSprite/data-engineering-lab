@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  body { width: 290px; margin: 0; font: 13px/1.45 -apple-system, "Segoe UI", Roboto, sans-serif; color: #1d2433; }
+  header { background: #2f6fed; color: #fff; padding: 12px 14px; }
+  header h1 { font-size: 15px; margin: 0; } header p { margin: 2px 0 0; opacity: .85; font-size: 12px; }
+  main { padding: 12px 14px; }
+  label.row { display: flex; justify-content: space-between; align-items: center; padding: 6px 0; }
+  select { font: inherit; padding: 2px 4px; }
+  .btn { display: block; width: 100%; margin-top: 8px; background: #2f6fed; color: #fff; border: 0; border-radius: 7px; padding: 7px; font: inherit; font-weight: 600; cursor: pointer; }
+  .btn.ghost { background: #f5f7fa; color: #1d2433; border: 1px solid #e3e6ec; }
+  .status { margin-top: 10px; font-size: 12px; color: #5b6475; }
+  .status.bad { color: #b42318; }
+  kbd { font: 11px ui-monospace, Consolas, monospace; background: #f5f7fa; border: 1px solid #e3e6ec; border-radius: 4px; padding: 0 4px; }
+</style>
+</head>
+<body>
+<header><h1>🎓 DE Coach</h1><p>Jupyter ⇄ Snowflake ⇄ Databricks</p></header>
+<main>
+  <label class="row">Hover tooltips <input type="checkbox" id="tooltips"></label>
+  <label class="row">Cell coach hints <input type="checkbox" id="coach"></label>
+  <label class="row">Compare with
+    <select id="focus"><option value="both">Both</option><option value="snowflake">Snowflake</option><option value="databricks">Databricks</option></select>
+  </label>
+  <button class="btn" id="open">Open coach panel</button>
+  <button class="btn ghost" id="tour">Start "Notebook basics" tour</button>
+  <button class="btn ghost" id="reset">Reset tour &amp; practice progress</button>
+  <div class="status" id="status"></div>
+  <div class="status">Shortcuts in Jupyter: <kbd>Alt+Shift+C</kbd> panel · <kbd>Alt+Shift+T</kbd> tips</div>
+</main>
+<script src="popup.js"></script>
+</body>
+</html>

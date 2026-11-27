@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "DE Coach for Jupyter",
+  "version": "1.0.0",
+  "description": "Tooltips, guided tours and cheat sheets that explain Jupyter notebooks in terms of Snowflake and Databricks.",
+  "permissions": ["storage"],
+  "action": { "default_popup": "popup.html", "default_title": "DE Coach" },
+  "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "content_scripts": [
+    {
+      "matches": ["http://localhost/*", "http://127.0.0.1/*", "https://localhost/*", "https://127.0.0.1/*"],
+      "js": ["data.js", "styles.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
